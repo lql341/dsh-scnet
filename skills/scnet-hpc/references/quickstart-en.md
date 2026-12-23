@@ -50,7 +50,7 @@ cd scnet-hpc
 ./scripts/install.sh
 ```
 
-The repository is designed to be shared by Codex, Claude Code, and OpenCode. Installation
+The repository is designed to be shared by Codex and OpenCode. Installation
 paths depend on the local agent layout; `install.sh --link` is useful when developing the
 skill from a shared source directory.
 
