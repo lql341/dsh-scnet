@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/lql341/scnet-hpc",
-  "commit": "55dccce3f1f346bdf22319100fd7b1d6b8a62d73",
+  "commit": "c3a68ed2545d830c27d5e32bceef22219eae13ea",
   "version": "0.6.18",
   "note": "Generated from the canonical scnet-hpc repository; run sync.sh to refresh."
 }
